@@ -1,0 +1,12 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0f2f44 0%, #07202d 100%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+canvas {
+  display: block;
+  image-rendering: auto;
+}
