@@ -1,4 +1,4 @@
-# Pênalti Perfeito
+# NiceShot
 
 ## Integrantes
 - Gabriel Quadros Garcia Pimentel
