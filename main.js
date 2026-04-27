@@ -255,6 +255,8 @@ function atualizarBola() {
     estadoJogo ="gameover"
   }
 
+  // Aqui temos 3 if por conta da verificação se a bola vai dentro do espaço do gol e não bate no goleiro
+
   if (bola.y < gol.y + gol.h) {
     if (bola.x > gol.x && bola.x < gol.x + gol.w) {
       if (!(bola.x > goleiro.x - 40 && bola.x < goleiro.x + 40 && bola.y < goleiro.y + 60)){
